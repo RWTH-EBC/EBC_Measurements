@@ -1,3 +1,5 @@
+![Logo](docs/logo/EBC-Measurements_Logo_Horizontal.png)
+
 # EBC-Measurements
 
 **All-in-One Toolbox for Measurement Data Acquisition and Data Logging**
